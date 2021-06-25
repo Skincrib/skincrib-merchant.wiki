@@ -1,6 +1,6 @@
 Many of the api's routes require specific variable structures and types to function. When these variables are expected, `@skincrib/skincrib-merchant` will require them.
 
-List of variables that `@skincrib/skincrib-merchant` requires:
+List of variables that `@skincrib/skincrib-merchant` will require:
 
 - steamid - A client's [SteamID64](https://developer.valvesoftware.com/wiki/SteamID)
 - apiKey - A client's [Steam APIKey](https://steamcommunity.com/dev/apikey)
