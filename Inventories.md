@@ -12,3 +12,18 @@ market.loadInventory('76561198066324036')
 }, (error)=>{
   console.error(error);
 });
+```
+
+Example inventory response:
+```js
+[
+ {
+   accepted: true
+   assetid: "22668188708"
+   icon: "-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpovbSsLQJfx_LLZTRB7dCJlYG0kfbwNoTdn2xZ_IsnjLuQo9_2i1HgrRVtYm_xJoLDegY3Y1jQqVjryOzn0cTq6ZyawHAypGB8svBLbDE1"
+   name: "★ Huntsman Knife | Fade (Factory New)"
+   price: 21666
+   tradable: true
+   type: "★ Covert Knife"
+ }, ...
+]
