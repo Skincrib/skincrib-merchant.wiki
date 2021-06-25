@@ -24,4 +24,5 @@ market.on('connected', (message)=>{
 
 ### listing_removed
 `listing_removed` is emitted whenever the module receives that a listing has been removed from the market.
-NOTE: If `reconnect` is set to `false`, this event will only include the Asset ID of the listing removed.
+
+**NOTE: If `reconnect` is set to `false`, this event will only include the Asset ID of the listing removed.**
