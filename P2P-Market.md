@@ -29,7 +29,7 @@
  - **Note:** Because this method allows multiple items to be listed at once, the method will always return an object of errors (Formatted `{'assetid': 'message'}`) and an array of successfully listen items.
 
 Example:
-```
+```js
 market.createListing({steamid: '', apiKey: '', tradeUrl: '', items: [{
  assetid: "22668188708",
  price: 21666,
