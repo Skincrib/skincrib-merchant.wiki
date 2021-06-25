@@ -19,4 +19,5 @@ Item example:
   assetid: '22628833076',
   price: 105,
   percentIncrease: 5
-}```
+}
+```
