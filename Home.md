@@ -25,7 +25,7 @@ List of variables that `@skincrib/skincrib-merchant` requires:
   - percentIncrease - Integer representing the percentage above base price the item is listed at.
 
 Item example:
-```
+```js
 {
   assetid: '22628833076',
   price: 105,
