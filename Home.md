@@ -3,7 +3,7 @@
 ## Constructor
 Before interacting with anything on the api, you must first initiate an instance of `@skincrib/skincrib-merchant`.
 Example:
-```
+```js
 const Skincrib = require('@skincrib/skincrib-merchant');
 const market = new Skincrib({
     key: 'KEY HERE', //skincrib merchant api key
