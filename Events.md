@@ -2,10 +2,26 @@
 
 Example:
 ```js
-skincrib.on('connected', (message)=>{
+market.on('connected', (message)=>{
   console.log(message);
 });
 ```
 
+### connected
+`connected` is emitted whenever the module has been connected to the websocket server.
+
+### disconnected
+`disconnected` is emitted whenever the module has been disconnected from the websocket server.
+
+### error
+`error` is emitted whenever the module receives an error from the websocket server. (Such as ratelimits)
+
 ### authenticated
-`authenticated`
+`authenticated` is emitted whenever the module has been authenticated to the websocket server.
+
+### listing_added
+`listing_added` is emitted whenever the module receives a new listing from the market.
+
+### listing_removed
+`listing_removed` is emitted whenever the module receives that a listing has been removed from the market.
+NOTE: If `reconnect` is set to `false`, this event will only include the Asset ID of the listing removed.
