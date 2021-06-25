@@ -1,0 +1,1 @@
+This method must be called at least once to authenticate to the Skincrib websocket server. If `reconnect` was set to false in the constructor, you will need to call this every time you get disconnected.
