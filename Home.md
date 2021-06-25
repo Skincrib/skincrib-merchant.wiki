@@ -12,3 +12,11 @@ List of variable types:
   - assetid - A Steam item's [AssetID](https://dev.doctormckay.com/topic/332-identifying-steam-items/)
   - price - Price of the item (multiplied by 100 so there are no floats)
   - percentIncrease - Integer representing the percentage above base price the item is listed at.
+
+Item example:
+```
+{
+  assetid: '22628833076',
+  price: 105,
+  percentIncrease: 5
+}```
