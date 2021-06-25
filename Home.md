@@ -1,5 +1,7 @@
 `@skincrib/skincrib-merchant` is used to interact with the Skincrib merchant API.
 
+**Note:** All methods of `@skincrib/skincrib-merchant` are promised-based. Async/await is supported.
+
 ## Constructor
 Before interacting with anything on the api, you must first initiate an instance of `@skincrib/skincrib-merchant`.
 Example:
