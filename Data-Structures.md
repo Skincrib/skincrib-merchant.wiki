@@ -8,7 +8,7 @@ List of variables that `@skincrib/skincrib-merchant` will require:
 - item - An object containing a minimum of `assetid`, `price`, and `percentIncrease`
   - assetid - A Steam item's [AssetID](https://dev.doctormckay.com/topic/332-identifying-steam-items/)
   - price - Price of the item (multiplied by 100 so there are no floats)
-  - percentIncrease - Integer representing the percentage above base price the item is listed at.
+  - percentIncrease - Integer representing the percentage above base price the item is listed at. Can range from 0-15.
 
 Item example:
 ```js
