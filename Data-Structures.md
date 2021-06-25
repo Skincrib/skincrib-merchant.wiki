@@ -1,4 +1,3 @@
-## Data Structures
 Many of the api's routes require specific variable structures and types to function. When these variables are expected, `@skincrib/skincrib-merchant` will require them.
 
 List of variables that `@skincrib/skincrib-merchant` requires:
