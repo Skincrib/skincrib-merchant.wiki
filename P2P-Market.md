@@ -20,13 +20,14 @@
  - **Note:** If `reconnect` is set to `false`, this method will always return `null`.
 
 
-### createListing(options)
+### createListings(options)
  - `options` - Required.
    - `steamid` - Client's SteamID64.
    - `apiKey` - Client's Steam API-Key.
    - `tradeUrl` - Client's Steam TradeURL.
    - `items` - Array of item objects
  - **Note:** Because this method allows multiple items to be listed at once, the method will always return an object of errors (Formatted `{'assetid': 'message'}`) and an array of successfully listen items.
+ - An array of items will create a separate listing for each item, Skincrib does not support "bundles" of items.
 
 Example:
 ```js
@@ -46,3 +47,4 @@ market.createListing({steamid: '', apiKey: '', tradeUrl: '', items: [{
  console.error(error);
 });
 ```
+### cancelListings(options)
