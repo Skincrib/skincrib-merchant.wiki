@@ -1,3 +1,5 @@
+For more specifics on listings, visit the [Listings Page](https://github.com/Skincrib/skincrib-merchant/wiki/Listings)
+
 ## Methods
 
 ### getAllListingsFromServer()
