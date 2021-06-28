@@ -21,8 +21,8 @@ Example Authenticate Response:
   steamid: '84561193023082129', 
   balance: 0,
   transactions: [{
-   steamid: '', //client steam id
-   type: '', //listing type
+   steamid: '84561194023032129', //client steam id
+   type: 'deposit', //listing type
    timestamp: 1657654526759, //time of transaction
    item: {
     name: 'P250 | Splash (Factory New)',
