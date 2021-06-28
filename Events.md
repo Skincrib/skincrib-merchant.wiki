@@ -19,10 +19,10 @@ market.on('connected', (message)=>{
 ### authenticated
 `authenticated` is emitted whenever the module has been authenticated to the websocket server.
 
-### listing_added
-`listing_added` is emitted whenever the module receives a new listing from the market.
+### listing.added
+`listing.added` is emitted whenever the module receives a new listing from the market.
 
-### listing_removed
-`listing_removed` is emitted whenever the module receives that a listing has been removed from the market.
+### listing.removed
+`listing.removed` is emitted whenever the module receives that a listing has been removed from the market.
 
 **NOTE: If `reconnect` is set to `false`, this event will only include the Asset ID of the listing removed.**
