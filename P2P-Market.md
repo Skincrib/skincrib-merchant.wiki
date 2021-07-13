@@ -70,12 +70,12 @@ market.createListings({steamid: '', apiKey: '', tradeUrl: '', items: [{
 ### cancelListings(options)
  - `options` - Required.
   - `steamid` - Client's SteamID64.
-  - `assetids` - An array of listing Asset IDs to cancel.
+  - `ids` - An array of listing IDs to cancel.
  - **Note:** Because this method allows multiple items to be listed at once, the method will always return an object of errors (Formatted `{'assetid': 'message'}`) and an array of successfully listen items.
 
 Example:
 ```js
-market.cancelListings({steamid: '', assetids: ['22788701092', '22788396634', ...]})
+market.cancelListings({steamid: '', ids: ['1ad12692-60d8-4968-b2d4-7b29bbf98dfa', ...]})
 .then((errors, cancelled)=>{
   if(Object.keys(errors).length > 0){
     Object.keys(errors).forEach(assetid => console.log(`Error: ${assetid}-${errors[assetid]}`));
@@ -86,3 +86,18 @@ market.cancelListings({steamid: '', assetids: ['22788701092', '22788396634', ...
 }, (error)=>{ //single error message is received if the whole function call errors
  console.error(error);
 });
+
+### confirmListing
+ - `options` - Required.
+  - `steamid` - Client's SteamID64.
+  - `id` - Listing ID to confirm.
+
+Example
+```js
+market.confirmListing({steamid: '', id: '1ad12692-60d8-4968-b2d4-7b29bbf98dfa'})
+.then((data)=>{
+  console.log(data);
+}, (err)=>{
+  console.error(err);
+});
+```
