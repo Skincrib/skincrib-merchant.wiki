@@ -86,7 +86,7 @@ market.cancelListings({steamid: '', ids: ['1ad12692-60d8-4968-b2d4-7b29bbf98dfa'
 }, (error)=>{ //single error message is received if the whole function call errors
  console.error(error);
 });
-
+```
 ### confirmListing
  - `options` - Required.
   - `steamid` - Client's SteamID64.
