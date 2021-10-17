@@ -27,5 +27,37 @@ market.on('connected', (message)=>{
 
 ### listing.update
 `listing.update` is emitted whenever a listing created by your merchant key or a withdraw of a listing under your merchant key has a status change.
+Example:
+```{ id: '',
+  steamid: '',
+  assetid: '',
+  type: '', //Can be: "deposit" or "withdraw"
+  state: '', //Can be: "pending" (trade is in progress), "cancelled", or "completed"
+  status: '', //Can be: "not_confirmed", "sell_confirmation", "send_item" (trigger a notification to the seller to send the item), "waiting_partner_send", "waiting_partner_accept", "accept_item", or "trade_complete"
+  expires: 0, //Unix time until trade expires
+  timestamp: 0,
+  partner:
+   { steamid: '', //Steamid of partner
+     name: '', //Username of partner
+     url: '',  //Profile URL
+     avatar: '24c7557cf3b8021b5d71fd66b73a49b97ec9f245',
+     registrationDate: 1520299727, //Unix timestamp of steam account creation
+     level: 54,  //Steam level
+     tradeUrl: '' //Included if status is "send_item"
+   },
+  listing:
+   { id: '',  
+     assetid: '',
+     item:
+      { name: '',  //Market hash name of item
+        type: '', 
+        icon:
+         '-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou-6kejhz2v_Nfz5H_uO-jb-dluX9MLrcmVRc7cF4n-SPoNql3gy3-RY6ZW-nIo-UcgFtNQnZrlm8lb-9hpG-757Kn3M36CQr7GGdwUIehQDeAQ' },
+     price: 0,  //Item price including percent
+     basePrice: 0,  //Skincrib base price
+     percentIncrease: 0, //Percent increase from skincrib base price
+     created: 1630592195982,  //Time the item was listed
+     tradeId: '4785875828' //Included if status is "accept_item"
+      } }```
 
 **NOTE: If `reconnect` is set to `false`, this event will only include the Asset ID of the listing removed.**
