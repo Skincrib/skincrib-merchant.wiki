@@ -30,8 +30,8 @@ market.on('connected', (message)=>{
 Example:
 ```js
 { id: '',
-  steamid: '',
-  assetid: '',
+  steamid: '',  //SteamID of user this update is related to
+  assetid: '',  //assetid of item this update is related to
   type: '', //Can be: "deposit" or "withdraw"
   state: '', //Can be: "pending" (trade is in progress), "cancelled", or "completed"
   status: '', //Can be: "not_confirmed", "sell_confirmation", "send_item" (trigger a notification to the seller to send the item), "waiting_partner_send", "waiting_partner_accept", "accept_item", or "trade_complete"
