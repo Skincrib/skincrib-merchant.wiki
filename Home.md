@@ -1,7 +1,9 @@
 `@skincrib/skincrib-merchant` is used to interact with the Skincrib merchant API.
 
 **Note:** All methods of `@skincrib/skincrib-merchant` are promised-based. Async/await is supported.
+## Flow of a user selling an item on skincrib.
 
+![Seller flow](https://cdn.discordapp.com/attachments/897938709624803418/897938927833481236/unknown.png)
 ## Constructor
 Before interacting with anything on the api, you must first initiate an instance of `@skincrib/skincrib-merchant`.
 Example:
