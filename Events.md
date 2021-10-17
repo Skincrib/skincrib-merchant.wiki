@@ -41,9 +41,9 @@ Example:
    { steamid: '', //Steamid of partner
      name: '', //Username of partner
      url: '',  //Profile URL
-     avatar: '24c7557cf3b8021b5d71fd66b73a49b97ec9f245',
-     registrationDate: 1520299727, //Unix timestamp of steam account creation
-     level: 54,  //Steam level
+     avatar: '24c7557cf3b8021b5d71fd66b73a49b97ec9f245', //Steam avatar link, left hash in to show format
+     registrationDate: 0, //Unix timestamp of steam account creation
+     level: 0,  //Steam level
      tradeUrl: '' //Included if status is "send_item"
    },
   listing:
@@ -53,7 +53,8 @@ Example:
       { name: '',  //Market hash name of item
         type: '', 
         icon:
-         '-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou-6kejhz2v_Nfz5H_uO-jb-dluX9MLrcmVRc7cF4n-SPoNql3gy3-RY6ZW-nIo-UcgFtNQnZrlm8lb-9hpG-757Kn3M36CQr7GGdwUIehQDeAQ' },
+         '-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpou-6kejhz2v_Nfz5H_uO-jb-dluX9MLrcmVRc7cF4n-SPoNql3gy3-RY6ZW-nIo-UcgFtNQnZrlm8lb-9hpG-757Kn3M36CQr7GGdwUIehQDeAQ' //item icon link format
+     },
      price: 0,  //Item price including percent
      basePrice: 0,  //Skincrib base price
      percentIncrease: 0, //Percent increase from skincrib base price
