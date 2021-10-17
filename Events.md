@@ -25,4 +25,7 @@ market.on('connected', (message)=>{
 ### listing.removed
 `listing.removed` is emitted whenever the module receives that a listing has been removed from the market.
 
+### listing.update
+`listing.update` is emitted whenever a listing created by your merchant key or a withdraw of a listing under your merchant key has a status change.
+
 **NOTE: If `reconnect` is set to `false`, this event will only include the Asset ID of the listing removed.**
