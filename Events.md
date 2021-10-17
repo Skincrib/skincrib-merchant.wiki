@@ -28,7 +28,8 @@ market.on('connected', (message)=>{
 ### listing.update
 `listing.update` is emitted whenever a listing created by your merchant key or a withdraw of a listing under your merchant key has a status change.
 Example:
-```{ id: '',
+```js
+{ id: '',
   steamid: '',
   assetid: '',
   type: '', //Can be: "deposit" or "withdraw"
@@ -58,6 +59,7 @@ Example:
      percentIncrease: 0, //Percent increase from skincrib base price
      created: 1630592195982,  //Time the item was listed
      tradeId: '4785875828' //Included if status is "accept_item"
-      } }```
+      } }
+```
 
 **NOTE: If `reconnect` is set to `false`, this event will only include the Asset ID of the listing removed.**
