@@ -1,5 +1,5 @@
 ## Master Price List
-If you need to fetch the master pricelist, use the following endpoint.  Prices are updated every hour.  Rate limit is 3req/minute, however please try to request this a maximum of once per hour in your production environment.
+If you need to fetch the master pricelist, use the following endpoint.  Prices are updated once a day.  Rate limit is 3req/minute, however please try to request this a maximum of once per day in your production environment.
 
 https://skincrib.com/api/merchant/prices?key=API_KEY
 
