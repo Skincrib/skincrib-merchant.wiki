@@ -9,3 +9,4 @@
 - **[Authentication](https://github.com/Skincrib/skincrib-merchant/wiki/Authentication)**
 - **[Inventories](https://github.com/Skincrib/skincrib-merchant/wiki/Inventories)**
 - **[P2P Market](https://github.com/Skincrib/skincrib-merchant/wiki/P2P-Market)**
+- **[Master Price List](https://github.com/Skincrib/skincrib-merchant/wiki/Master-Price-List)**
