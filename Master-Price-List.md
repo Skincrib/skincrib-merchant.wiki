@@ -10,4 +10,5 @@ This will return a json array of items and their prices in the following format.
    "name":"AUG | Akihabara Accept (Field-Tested)",
    "price":57095,
    "dateUpdated":1634701382629
-}```
+}
+```
