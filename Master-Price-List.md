@@ -1,7 +1,7 @@
 ## Master Price List
-In case you need a master price list there's an endpoint you can fetch to get this.
+If you need to fetch the master pricelist, use the following endpoint.
 
-https://skincrib.com/api/merchant/prices?key=
+https://skincrib.com/api/merchant/prices?key=API_KEY
 
 This will return a json array of items and their prices in the following format.
 ```js
