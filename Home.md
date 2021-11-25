@@ -1,3 +1,5 @@
+# IMPORTANT - FOR NOW YOU ARE ONLY ALLOWED 1 CONNECTION PER MERCHANT KEY CONNECTING MULTIPLE TIMES/FROM MULTIPLE PLACES AT THE SAME TIME WILL CAUSE ISSUES (i.e. on a dev/prod server)
+
 `@skincrib/skincrib-merchant` is used to interact with the Skincrib merchant API.
 
 **Note:** All methods of `@skincrib/skincrib-merchant` are promised-based. Async/await is supported.
